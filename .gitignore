@@ -1,0 +1,12 @@
+# 忽略常见的构建产物，但保留可执行文件以便包含在仓库中
+bin/
+obj/
+*.o
+*.obj
+*.dll
+*.pdb
+*.ilk
+*.log
+.vscode/
+*.user
+*.suo
